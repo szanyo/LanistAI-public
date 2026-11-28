@@ -117,11 +117,14 @@ source = Path('lanista/rl_model_storage/models/susan_project')
 target = Path(os.environ['LANISTAI_DATA_HOME']) / 'rl_model_storage/models/susan_project'
 target.parent.mkdir(parents=True, exist_ok=True)
 shutil.copytree(source, target)
+(target / 'resources/training_scenarios').mkdir(exist_ok=True)
 ensure_tensorboard_structure(str(target))
 PY
 ```
 
 Set the same environment variables in each shell used to run the application.
+The model selector checks for the training-scenario directory before loading
+the runtime. The application populates it when it first generates scenarios.
 The application writes sessions and measurements under the selected data home.
 The repository copy remains the input for creating a new workspace.
 
