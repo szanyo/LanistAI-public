@@ -23,7 +23,18 @@ python3.13 -m venv .venv
 source .venv/bin/activate
 ```
 
-Install the pinned packages from a package index.
+If this Python build does not provide `ensurepip`, use the
+[official PyPA bootstrap](https://pip.pypa.io/en/stable/installation/#get-pip-py)
+with a virtual environment created without pip.
+
+```bash
+python3.13 -m venv --without-pip .venv
+curl -fLsS https://bootstrap.pypa.io/get-pip.py -o .venv/get-pip.py
+.venv/bin/python .venv/get-pip.py 'pip==25.2'
+source .venv/bin/activate
+```
+
+Install the pinned packages from PyPI.
 
 ```bash
 python -m pip install -r requirements.txt
