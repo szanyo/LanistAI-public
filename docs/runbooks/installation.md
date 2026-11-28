@@ -58,9 +58,12 @@ Copy the complete `wheels` directory into `offline/wheels/`, including its
 `SHA256.json` file. Verify it before editing the repository configuration.
 The manifest records the digest of each wheel.
 
-If you received the wheel collection as three release assets, put the parts
-and `SHA256SUMS` in one directory. From the repository root run the following,
-using the absolute path to the download directory.
+Download all three parts ending in `part-00`, `part-01` and `part-02` and
+the `SHA256SUMS` file. Keep their original names and place them in one
+directory. [Download the offline wheel collection from Google Drive](https://drive.google.com/drive/folders/1ykG0Mipvr9jTr0nv2bDNhFi2P-_16X4R?usp=sharing)
+
+From the repository root, run the following commands using the absolute path
+to the download directory.
 
 ```bash
 export WHEEL_ASSETS=/absolute/path/to/downloads
