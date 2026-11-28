@@ -123,15 +123,16 @@ PY
 ```
 
 Set the same environment variables in each shell used to run the application.
-The model selector checks for the training-scenario directory before loading
-the runtime. The application populates it when it first generates scenarios.
+The model copy includes the archived training scenarios and both checkpoints.
+If an older workspace already exists, choose a new `LANISTAI_DATA_HOME`
+before copying to use the archived scenarios.
 The application writes sessions and measurements under the selected data home.
 The repository copy remains the input for creating a new workspace.
 
 ## Verify the installation
 
 The following optional check copies the model into a temporary directory,
-loads the SB3 plugin, generates 21 training scenarios, and performs an
+loads the SB3 plugin and the 21 archived training scenarios, and performs an
 eight-step CPU PPO update with SUMO.
 It uses the model policy with reduced rollout and epoch counts, then saves and
 reloads the native SB3 policy and checks its deterministic action. It checks

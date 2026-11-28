@@ -54,13 +54,10 @@ available after [configuring SUMO](installation.md#configure-sumo).
 1. Open Configure with F1. Choose Evaluation and the framework that matches
    the checkpoint.
 2. Select the included session and checkpoint for that framework.
-3. Select **GUI (real-time)** and choose a scenario index if the selector
-   offers one. A fresh workspace uses scenario 0 on the first run.
-4. Apply the configuration and press Start. On first use the application
-   generates the configured scenarios, then opens the SUMO window.
-   After generation the scenario selector can list the available indices.
+3. Select **GUI (real-time)** and choose a scenario index from 0 through 20.
+4. Apply the configuration and press Start to open the SUMO window.
 
-GUI evaluation uses one generated scenario from the training curriculum. The
+GUI evaluation uses one archived scenario from the training curriculum. The
 headless Library profile runs the frozen 100 held-out cases used in the paper.
 
 ## Sweep output

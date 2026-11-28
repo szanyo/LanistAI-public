@@ -1,0 +1,326 @@
+{
+  "archive_id": "20261005-1944",
+  "generated_on": "2026-09-21",
+  "archive_description": "Shared training inventory archived before replacement on 5 October 2026",
+  "runtime_resources_sha256": {
+    "ZalaZone_full.net.xml": "97bb60910b564e1d113a2c7f1dd85936c2b303350e7f35c8bc375d00dc93c801",
+    "gui-settings.xml": "d50154dc28f4a42ee52a1d540c9ea66ab55aff31164107f9779c79106f3abcc5"
+  },
+  "files": [
+    {
+      "path": "random_scenario_0/route_0.rou.xml",
+      "archive_sha256": "efe95a2e2407f65ec123d09d37ab7d5238796762b985d3f45e89ffabb604ee6f",
+      "publication_sha256": "7e473fdd3942594c7f251dfabd374bc91ab733933d6b6fa6dc828142486157c0"
+    },
+    {
+      "path": "random_scenario_0/smartcity_0.sumocfg",
+      "archive_sha256": "8019448be3d6b8af2cf073897f3c6db2db0a6c137018cad5721e59248ff49119",
+      "publication_sha256": "c3cc725c64b6e5a9161ddb6ee3093a2d77416be70740160de594583f9df88eaa"
+    },
+    {
+      "path": "random_scenario_0/scenario_manifest_configuration.yaml",
+      "archive_sha256": "8c907f4f4d251a8284663b35c6ee7ca16d0997e6222b37c1e39a9a08ea16550b",
+      "publication_sha256": "8c907f4f4d251a8284663b35c6ee7ca16d0997e6222b37c1e39a9a08ea16550b"
+    },
+    {
+      "path": "random_scenario_1/route_1.rou.xml",
+      "archive_sha256": "3cccd9db54938827f321ab1aec0928c1b8e1bc07db36592628d0d026794a39d6",
+      "publication_sha256": "e22b84637a1185257af671cd86358c1391067e66e1b45186dc991b16d3139470"
+    },
+    {
+      "path": "random_scenario_1/smartcity_1.sumocfg",
+      "archive_sha256": "4589bc5ecff3116deeab24e19823b15439fcf5f6bc6260d19775b5531078e680",
+      "publication_sha256": "9cdebcd42219e504f0a60525a8b53a6332fd35298671a8e5008a680171924037"
+    },
+    {
+      "path": "random_scenario_1/scenario_manifest_configuration.yaml",
+      "archive_sha256": "7a6804fb3c4bc33d65f6b11857787cbb97356c345385b61bf63818735dfce3d5",
+      "publication_sha256": "7a6804fb3c4bc33d65f6b11857787cbb97356c345385b61bf63818735dfce3d5"
+    },
+    {
+      "path": "random_scenario_2/route_2.rou.xml",
+      "archive_sha256": "b008d7e8d30dcd8c058348e9871850385e71eb9539ec5b8feefa7b4127d42e10",
+      "publication_sha256": "102e3a740fbfe47177c7ebcb9f0ac8a03dc5f0dcba26359bc7158828cdfa3ba2"
+    },
+    {
+      "path": "random_scenario_2/smartcity_2.sumocfg",
+      "archive_sha256": "5ee45ac48a3a269d2d3d67fb39d2f080a467695fe26d2d80199f52370c1bdb3f",
+      "publication_sha256": "8f527845e904a114dd5e06b07b660c784cdaa68bed0173f30cacc75f0234a959"
+    },
+    {
+      "path": "random_scenario_2/scenario_manifest_configuration.yaml",
+      "archive_sha256": "432912d5ef5f3a0c1bbd1dc1d6816b2c6dad56ecb2b8a1b78127eac0be344eb8",
+      "publication_sha256": "432912d5ef5f3a0c1bbd1dc1d6816b2c6dad56ecb2b8a1b78127eac0be344eb8"
+    },
+    {
+      "path": "random_scenario_3/route_3.rou.xml",
+      "archive_sha256": "59b668943d5c8e73935f4fcb601fd9ead2f69916dc99334f53c5f160dbf3ee04",
+      "publication_sha256": "954efe86af4479e5cfa958c32edc7ff451d43e98c8c3c750fa1ef496f3dead96"
+    },
+    {
+      "path": "random_scenario_3/smartcity_3.sumocfg",
+      "archive_sha256": "7c86ab9ad8fec311db66286c6fe7325abda166709c9159ce90e379573e78b504",
+      "publication_sha256": "7b592cf3d9550da3ba998cf8a1bf63ec3f7db838e955b75b9624e5628587323d"
+    },
+    {
+      "path": "random_scenario_3/scenario_manifest_configuration.yaml",
+      "archive_sha256": "00ec5f5081f2db507f4e2c623ef6a4f8fc858cb91db955da0f93a4c975a6fc66",
+      "publication_sha256": "00ec5f5081f2db507f4e2c623ef6a4f8fc858cb91db955da0f93a4c975a6fc66"
+    },
+    {
+      "path": "random_scenario_4/route_4.rou.xml",
+      "archive_sha256": "857356f6f8825fd0e277dc81a164cd263e3570e4e4fb52e8dfdef496957d88f2",
+      "publication_sha256": "34363ee0f72b38bc3c3160e1c13fc6cdcf2c506adfa1a2aa17ec4d6ab0711397"
+    },
+    {
+      "path": "random_scenario_4/smartcity_4.sumocfg",
+      "archive_sha256": "8503cbc833d24dd637204c2c3247a78ae581dadc3564d684f76ef8d0cc6bf7d4",
+      "publication_sha256": "380d7a60b424cef0e712bc5f783845346f1600ba4a57a86b46b00f93217ffb7d"
+    },
+    {
+      "path": "random_scenario_4/scenario_manifest_configuration.yaml",
+      "archive_sha256": "3e4b755df2292f11acd0ec5d683a91aef4a52cda793bc07b25b9a850e77b46ef",
+      "publication_sha256": "3e4b755df2292f11acd0ec5d683a91aef4a52cda793bc07b25b9a850e77b46ef"
+    },
+    {
+      "path": "random_scenario_5/route_5.rou.xml",
+      "archive_sha256": "cb0ab69ef26180bffaf83c07371630125f1415b86fccc576e469688f4555545d",
+      "publication_sha256": "ba61ef445998f38ea7cbb199c1a57964eeeb360aa0c9d5d0b01bba78deb494b5"
+    },
+    {
+      "path": "random_scenario_5/smartcity_5.sumocfg",
+      "archive_sha256": "5ffcdbc963315a0a59a89d98d744a68627c9af5dd7e4e1d46f0106e315929096",
+      "publication_sha256": "3e04b4728039b465cbd514518da87b44af5f11241ae6d22d5a650e2bc0b110ab"
+    },
+    {
+      "path": "random_scenario_5/scenario_manifest_configuration.yaml",
+      "archive_sha256": "1d327f79f64a1a842dd5a4f66faadca012d8de89aca76272e7c0382bae08d7e1",
+      "publication_sha256": "1d327f79f64a1a842dd5a4f66faadca012d8de89aca76272e7c0382bae08d7e1"
+    },
+    {
+      "path": "random_scenario_6/route_6.rou.xml",
+      "archive_sha256": "efa96ddae0cdd5f9f6ee553b55302c40e3f573d3f79d396315645a3e2d926245",
+      "publication_sha256": "11a2841e1aa3902aaeb3ebd4e3c775591978dd4287af15f439a4aebef8aa805b"
+    },
+    {
+      "path": "random_scenario_6/smartcity_6.sumocfg",
+      "archive_sha256": "3c7894527fb71cc59c31c45740cdcc34c5c0f652d0ff1823a160f71dcc5425b2",
+      "publication_sha256": "15ad05b48e695056f0b3237e6b1c4dde7aca741ec8e00a337021ffc543714a8c"
+    },
+    {
+      "path": "random_scenario_6/scenario_manifest_configuration.yaml",
+      "archive_sha256": "66657e315047a452e0adf5fe9954e8126055cafb9a21048a87d90ee7ed145d5c",
+      "publication_sha256": "66657e315047a452e0adf5fe9954e8126055cafb9a21048a87d90ee7ed145d5c"
+    },
+    {
+      "path": "random_scenario_7/route_7.rou.xml",
+      "archive_sha256": "fd9a9889f6925122e735891f28a1988fc2e6f53b11c84123e49c1fd36e70ac63",
+      "publication_sha256": "72938b78254a06e2ee6bebf3d0d822059fd6f1907f7813b5919f1490f849fa38"
+    },
+    {
+      "path": "random_scenario_7/smartcity_7.sumocfg",
+      "archive_sha256": "c6036e0610ed75b4e826b7d4109e3ffd7ed27e4520629e988be13282df53b265",
+      "publication_sha256": "65ec57ed9f31eee6cf002526e5f737fc62dd304fd2408cc9dd69721fb0585b2e"
+    },
+    {
+      "path": "random_scenario_7/scenario_manifest_configuration.yaml",
+      "archive_sha256": "e00fdb3f212ef47866970057b2942359603b7ba14a74b279e7cd1f498c471221",
+      "publication_sha256": "e00fdb3f212ef47866970057b2942359603b7ba14a74b279e7cd1f498c471221"
+    },
+    {
+      "path": "random_scenario_8/route_8.rou.xml",
+      "archive_sha256": "9f70839521c4fd8a0dab4a266ab9b976e33e34d068d79c071f33e13bbb802e90",
+      "publication_sha256": "b1fa738fc838c8a2ee43e34e37117e2fe2a5fbfe10508e42ad0daa803af5a26b"
+    },
+    {
+      "path": "random_scenario_8/smartcity_8.sumocfg",
+      "archive_sha256": "b721cf7ef3fecbf0c632781db255b5b64595052c4391855adaa16295b62ef4ee",
+      "publication_sha256": "05e1673fbab93e910b357aa2d23868bca0fc5b9aa4199a35a38e7cf6d2de4cdc"
+    },
+    {
+      "path": "random_scenario_8/scenario_manifest_configuration.yaml",
+      "archive_sha256": "aaee6836ec160fe304d1cab726ce271da4c1f30e137bad961c6b4b581c6df288",
+      "publication_sha256": "aaee6836ec160fe304d1cab726ce271da4c1f30e137bad961c6b4b581c6df288"
+    },
+    {
+      "path": "random_scenario_9/route_9.rou.xml",
+      "archive_sha256": "06dbc19eb75fee4a0bb510595757f6a3c700972d8302b283f692bcb8203aa115",
+      "publication_sha256": "6e1ae170bacfab3e03015ca5b7802e3aaeec179703b43d2c0c358063feee5bb5"
+    },
+    {
+      "path": "random_scenario_9/smartcity_9.sumocfg",
+      "archive_sha256": "27d21ab51cf9d900ee3589ca0da0f74dd1340b3df630d6c3488bb24c992f7448",
+      "publication_sha256": "29498b586129e012d9bb3b8e3da59e85958b1626a6d2d6b1e01bb38feee2355f"
+    },
+    {
+      "path": "random_scenario_9/scenario_manifest_configuration.yaml",
+      "archive_sha256": "0a81fe7bd7b0d53c8b59ebe8716c743a90dca5a8b1e141229e4abea6f7bd013f",
+      "publication_sha256": "0a81fe7bd7b0d53c8b59ebe8716c743a90dca5a8b1e141229e4abea6f7bd013f"
+    },
+    {
+      "path": "random_scenario_10/route_10.rou.xml",
+      "archive_sha256": "52df3179e4cc1edee15749423d81d17d31e72fbe1d7b18bbbfc9a7a661d5267f",
+      "publication_sha256": "d94f2a634db13b3b7d0188b90dc1bd711fd56e4aea7c40dd45002675fecae787"
+    },
+    {
+      "path": "random_scenario_10/smartcity_10.sumocfg",
+      "archive_sha256": "24cca7c14c25599781aac6ec537c82607d29b7565fe1146b260e0a6727163b08",
+      "publication_sha256": "c11e018b8b0194aaa39f9103b9e276aba11f3479ba73a7da76ed106b7ceb4f06"
+    },
+    {
+      "path": "random_scenario_10/scenario_manifest_configuration.yaml",
+      "archive_sha256": "ff6eb0941cc6f1c6e4c6624d4e16d491d44f02b24833e7e20c14129558dc1e39",
+      "publication_sha256": "ff6eb0941cc6f1c6e4c6624d4e16d491d44f02b24833e7e20c14129558dc1e39"
+    },
+    {
+      "path": "random_scenario_11/route_11.rou.xml",
+      "archive_sha256": "6b3931cf91e7970c2476e6d5127baea33c5bcaed57255612145416cb7fe5c389",
+      "publication_sha256": "f3f0ec57a309fe6bb4374fab1eff86f19666ec0f989940354346376ddb618093"
+    },
+    {
+      "path": "random_scenario_11/smartcity_11.sumocfg",
+      "archive_sha256": "64ef79cf15d6dd44bec24c97cf7e29fd7f234a85cc0ee3246ab8946ba024a956",
+      "publication_sha256": "7adae9ee753e935440fad6af63ff8ea79a94502e715804634098787ff04c3e91"
+    },
+    {
+      "path": "random_scenario_11/scenario_manifest_configuration.yaml",
+      "archive_sha256": "e2eb213c2a853bfa86f0315d7a4ac7717ec2f9823ff3371f5dfd3040336c94c1",
+      "publication_sha256": "e2eb213c2a853bfa86f0315d7a4ac7717ec2f9823ff3371f5dfd3040336c94c1"
+    },
+    {
+      "path": "random_scenario_12/route_12.rou.xml",
+      "archive_sha256": "57a71dda7e8c9fd746779017331326dc71a7c94cdcf094e8a3d856a1c3da4905",
+      "publication_sha256": "edcf1a6960f7e5d89a0e399f772d940d844e96ec02988606ab87284b71e6b4f9"
+    },
+    {
+      "path": "random_scenario_12/smartcity_12.sumocfg",
+      "archive_sha256": "a46f1ba1cd413e6bea2dd542a765603a310afd6d2bae26e098785adef831b4e1",
+      "publication_sha256": "d3f602ea01819ab98be1852eebb8244544374d62e5c3a44285b9e88572f2d25d"
+    },
+    {
+      "path": "random_scenario_12/scenario_manifest_configuration.yaml",
+      "archive_sha256": "b77c8bd093a48cffbc0071cf8fb7eca1655ed0745044bf13e334595ce26cfd1c",
+      "publication_sha256": "b77c8bd093a48cffbc0071cf8fb7eca1655ed0745044bf13e334595ce26cfd1c"
+    },
+    {
+      "path": "random_scenario_13/route_13.rou.xml",
+      "archive_sha256": "d0515307df3c2daeace1acf7574519b4e5e48e8fc0dad4cd485fed7c4017ea7f",
+      "publication_sha256": "e77fb0621f01cbdd7068ba0d3450b8670c1f5537520be33d7ff458253acc3973"
+    },
+    {
+      "path": "random_scenario_13/smartcity_13.sumocfg",
+      "archive_sha256": "cfa195d2ea6846b95712f2a41a1a21937b7a7bab0518fecaaa5cfca5d8ac6c34",
+      "publication_sha256": "fb6162482ae00bdf81d789391617cc2a2435f1b1fc910aaa4b91b9876e92b3d8"
+    },
+    {
+      "path": "random_scenario_13/scenario_manifest_configuration.yaml",
+      "archive_sha256": "a10be83aa7e9b51832c6db29356dd4e2eef9f68cfd2e1be850cb07ec247f3679",
+      "publication_sha256": "a10be83aa7e9b51832c6db29356dd4e2eef9f68cfd2e1be850cb07ec247f3679"
+    },
+    {
+      "path": "random_scenario_14/route_14.rou.xml",
+      "archive_sha256": "054719b431459dff84f40b0dd6c59fca4ad7b5d830cf9188552be230781fb743",
+      "publication_sha256": "59abec5eb7f513e803998db0323231f6a810d695d935acba98c8d699d4b8f740"
+    },
+    {
+      "path": "random_scenario_14/smartcity_14.sumocfg",
+      "archive_sha256": "775d27464456193f26e7dee7e65d6e90847a17384f212e2d6c3cbadb06c2e939",
+      "publication_sha256": "bdccaa5634fcf021b5534b71ef3b08cd1b5b3de3280d8c0d157aae44c5652273"
+    },
+    {
+      "path": "random_scenario_14/scenario_manifest_configuration.yaml",
+      "archive_sha256": "8ce88a560665b5ac423107bcec40565269bdb61b4ad2569db1d3cda1ec6f17f6",
+      "publication_sha256": "8ce88a560665b5ac423107bcec40565269bdb61b4ad2569db1d3cda1ec6f17f6"
+    },
+    {
+      "path": "random_scenario_15/route_15.rou.xml",
+      "archive_sha256": "eeb2298a42f7df7030136ad174e78950d1c95254738095e93096b595d60a1a55",
+      "publication_sha256": "425affecb7788be24bd2c576ef49555d8bd40cc1dfdbe582c73a9b61237d5d0e"
+    },
+    {
+      "path": "random_scenario_15/smartcity_15.sumocfg",
+      "archive_sha256": "8dc9c7fafada96284fe12751ced0e6ab95ab71a8b3cab2a66066edb7fb57bfc5",
+      "publication_sha256": "e36ace9b674e8d79b4c46817846dbea45a201ed43d08b0a0b0cb05951265d912"
+    },
+    {
+      "path": "random_scenario_15/scenario_manifest_configuration.yaml",
+      "archive_sha256": "b0082bd58fce2903bb1e96cecf6c7f2852d7128d20a8e5b096e43a5f28c81894",
+      "publication_sha256": "b0082bd58fce2903bb1e96cecf6c7f2852d7128d20a8e5b096e43a5f28c81894"
+    },
+    {
+      "path": "random_scenario_16/route_16.rou.xml",
+      "archive_sha256": "25c862722feb2faf20ad2c8251871c17bf28c51334e343264e75cbeb61a726cf",
+      "publication_sha256": "6cc51484569ea3d4394c9ecca973258a0f68d1e2053aa43024423ede6e4f0438"
+    },
+    {
+      "path": "random_scenario_16/smartcity_16.sumocfg",
+      "archive_sha256": "7d56f694f34603e0b2fad951cbd1844bc7cb0cf64a08c18b12d8e33d935e5d6f",
+      "publication_sha256": "889b6bc34085d9a6bd074170992e0066d89336741c86bdc2611ee11ecbd10df4"
+    },
+    {
+      "path": "random_scenario_16/scenario_manifest_configuration.yaml",
+      "archive_sha256": "2d11599768e31cf01f0371e19c83a5680f5bc55e2070d50c2885b82f6a97d340",
+      "publication_sha256": "2d11599768e31cf01f0371e19c83a5680f5bc55e2070d50c2885b82f6a97d340"
+    },
+    {
+      "path": "random_scenario_17/route_17.rou.xml",
+      "archive_sha256": "84151e95f7383af541d1950b7afdc88669ad4f8b5341d8d8dfeef1bc984f4af9",
+      "publication_sha256": "1240057a7de891dd61bfeb952d47391ea38caf61afc10791941a3e1750ba6dac"
+    },
+    {
+      "path": "random_scenario_17/smartcity_17.sumocfg",
+      "archive_sha256": "94dbcce3558dff6ec75b4f7ac7daf179b8c632dbda3acc425ddf60f12f20fd66",
+      "publication_sha256": "be98040bb2c846e39e1870d7227ad8307b35042b9502ec673c05ef854e436d38"
+    },
+    {
+      "path": "random_scenario_17/scenario_manifest_configuration.yaml",
+      "archive_sha256": "21bda6a3523b695d4b8c0a76dcc42df1ab0b3f08b45bbef85499e35ea9ae8034",
+      "publication_sha256": "21bda6a3523b695d4b8c0a76dcc42df1ab0b3f08b45bbef85499e35ea9ae8034"
+    },
+    {
+      "path": "random_scenario_18/route_18.rou.xml",
+      "archive_sha256": "7a4da0eb1d6a790faf69363d4ef50701260457749319a76cfaee71832c112709",
+      "publication_sha256": "88484553da4e76f39151f0fc5a24348c39cf948ef33d62a5cfd279276ff7fb7e"
+    },
+    {
+      "path": "random_scenario_18/smartcity_18.sumocfg",
+      "archive_sha256": "8edb11f0108f6187de67137b824daf5e10cb6213c5e8ebeed7ec6e43e591106a",
+      "publication_sha256": "2a87acc7ee2282a1b5a6e6e2ea50bfdf8cdd5257ddd16d55274ef4c41a37f89b"
+    },
+    {
+      "path": "random_scenario_18/scenario_manifest_configuration.yaml",
+      "archive_sha256": "0af3a81cfde719a42885348a32317bfea754fc2008528b9d15977bb779983b15",
+      "publication_sha256": "0af3a81cfde719a42885348a32317bfea754fc2008528b9d15977bb779983b15"
+    },
+    {
+      "path": "random_scenario_19/route_19.rou.xml",
+      "archive_sha256": "6b674e069a7a737d9260ac45974660f9a12c7ea5edfb42ff8cd0dce407af1b62",
+      "publication_sha256": "c36bad4d4d795c0ef181d199c96a7e585de80534289c161f44817cb2903cc300"
+    },
+    {
+      "path": "random_scenario_19/smartcity_19.sumocfg",
+      "archive_sha256": "6156099d7a3fc4ee9331072419acbbeb95001cd3177251b188b7a750ceaada0c",
+      "publication_sha256": "b4c559d78f7a54d96c112baf494f20bb70220374f155161901b4a6a255395345"
+    },
+    {
+      "path": "random_scenario_19/scenario_manifest_configuration.yaml",
+      "archive_sha256": "2704d98477fb00c7e70bc1cb319c8af69f51f17c3c1ebffce3442e22b46d0008",
+      "publication_sha256": "2704d98477fb00c7e70bc1cb319c8af69f51f17c3c1ebffce3442e22b46d0008"
+    },
+    {
+      "path": "random_scenario_20/route_20.rou.xml",
+      "archive_sha256": "fe5301ee571159863e562edc9df8764b967171f4e3c0d9ec68b83c81077a11c0",
+      "publication_sha256": "650a026f0062a0b438f8a84fb5456238dabdcb1798df017809f3b46e3730ff75"
+    },
+    {
+      "path": "random_scenario_20/smartcity_20.sumocfg",
+      "archive_sha256": "ca4837ffcf1e0436f8c7dd8a7a98f74189778cd9cd8b6dc46fa318e54eb73605",
+      "publication_sha256": "1a5dfa09ea9cebdc511561c9d9743181c9964dbcc168f140d3b0f855afccf277"
+    },
+    {
+      "path": "random_scenario_20/scenario_manifest_configuration.yaml",
+      "archive_sha256": "2f71bbb51583c6d403f7d62e22adbd3b260d77c6ac0172d87d5ce963260ff707",
+      "publication_sha256": "2f71bbb51583c6d403f7d62e22adbd3b260d77c6ac0172d87d5ce963260ff707"
+    }
+  ]
+}

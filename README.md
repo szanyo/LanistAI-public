@@ -2,14 +2,14 @@
 
 This repository contains the LanistAI reinforcement learning workbench and
 the autonomous driving experiment described in the accompanying paper. The
-experiment uses SUMO, PPO, generated training scenarios and a fixed held-out
+experiment uses SUMO, PPO, archived training scenarios and a fixed held-out
 scenario library. The application supports Stable-Baselines3 and Ray RLlib.
 
 ## Contents
 
 - `lanista/` contains the application and its resources
 - `lanista/rl_model_storage/models/susan_project/` contains the experiment's model,
-  training configuration, both paper checkpoints and the 100-scenario evaluation library
+  21 archived training scenarios, both paper checkpoints and the 100-scenario evaluation library
 - [Paper results and data](docs/results.md) maps figures and tables to their source files
 - `requirements.txt` pins the Python environment used on Linux x86-64
 - `PUBLICATION-SOURCE.json` records the historical Git references

@@ -24,7 +24,7 @@ These sessions predate the selected source snapshot, whose
 model manifest declares version `v1.3.232`. The paper provenance does not identify the exact source
 checkout. The two original checkpoints and their session metadata are
 included under the model's `training_sessions/` directory. A fresh training
-run generates new traffic and learns a new policy.
+run uses the included traffic inputs and learns a new policy.
 
 ## Train the model
 
@@ -32,14 +32,24 @@ Complete the [installation](runbooks/installation.md), then follow the
 [training steps](guide/using-the-application.md#start-a-training-session).
 Select SB3 or Ray RLlib and create a fresh session.
 
-The runtime generates 21 training cases on first use according to the
-framework's `scenario_manager_configuration.yaml`. The endpoints of the
+The workspace contains 21 archived training cases under
+`resources/training_scenarios/`. This shared set was generated on
+21 September 2026, before both paper sessions, and archived before its
+replacement on 5 October. The session manifests do not record individual
+scenario digests. [Training scenario provenance](../training-scenarios-provenance.json)
+records the archive and the SHA-256 values of the recovered files. Route
+data and scenario settings are preserved. The export removes local paths
+from XML comments and makes the network and GUI paths relative.
+
+Use a fresh writable workspace when adopting this snapshot so previously
+generated routes cannot take the place of the archived set. The framework's
+`scenario_manager_configuration.yaml` describes the training inventory.
+The endpoints of the
 traffic schedule are 10 vehicles and one pedestrian and 200 vehicles and
 25 pedestrians. SUMO advances in 0.05-second steps with up to 7000 active policy
-steps after warmup. Curriculum rules can impose shorter limits. The route
-generator invokes SUMO randomTrips with `--random`.
+steps after warmup. Curriculum rules can impose shorter limits.
 The shared PPO settings are in `resources/utils/training/ppo_config.py`.
-Record the generated routes, framework, run configuration, hardware,
+Record the route inventory, framework, run configuration, hardware,
 software versions and snapshot digest alongside each run.
 
 The historical jitter reward uses the largest of the local, trend and
@@ -69,7 +79,8 @@ select a compatible checkpoint, run the four groups of 25 cases and locate
 the run evidence under `tensorboard/evaluation/libraries/` in the model workspace.
 
 Verify the held-out scenario files before evaluating. The temporary training
-directory in this command keeps the verification independent of generated routes.
+directory in this command keeps the verification independent of the local
+training workspace.
 
 ```bash
 python - <<'PY'
