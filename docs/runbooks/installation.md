@@ -47,6 +47,17 @@ Copy the complete `wheels` directory into `offline/wheels/`, including its
 `SHA256.json` file. Verify it before editing the repository configuration.
 The manifest records the digest of each wheel.
 
+If you received the wheel collection as three release assets, put the parts
+and `SHA256SUMS` in one directory. From the repository root run the following,
+using the absolute path to the download directory.
+
+```bash
+export WHEEL_ASSETS=/absolute/path/to/downloads
+(cd "$WHEEL_ASSETS" && sha256sum -c SHA256SUMS) &&
+  cat "$WHEEL_ASSETS"/lanista-wheels-linux-x86_64-cp313.tar.part-* | tar -xf -
+python tools/verify_snapshot.py --wheels
+```
+
 On systems where `venv` reports that `ensurepip` is missing, install the
 Python 3.13 virtual environment package provided by the operating system. If
 the offline wheel collection is present, a new environment can instead be

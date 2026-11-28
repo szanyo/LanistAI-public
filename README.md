@@ -11,6 +11,7 @@ scenario library. The application supports Stable-Baselines3 and Ray RLlib.
 - `lanista/rl_model_storage/models/susan_project/` contains the experiment's model,
   21 archived training scenarios, both paper checkpoints and the 100-scenario evaluation library
 - [Paper results and data](docs/results.md) maps figures and tables to their source files
+- [Paired evaluation](docs/reproduction.md#scope-of-the-statistical-reports) recalculates the paper's IQMs and intervals
 - `requirements.txt` pins the Python environment used on Linux x86-64
 - `PUBLICATION-SOURCE.json` records the historical Git references
 - `SNAPSHOT-SHA256.json` records the copied files and their SHA-256 digests

@@ -113,10 +113,17 @@ and run identities.
 
 ## Scope of the statistical reports
 
-This snapshot produces run-level summaries. The paper's paired IQM,
-group-stratified bootstrap intervals and post-departure stop counts use a
-separate analysis workflow. Those tables cannot be regenerated with the
-included report generator alone.
+From the repository root with the Python environment active, recompute and
+verify the published IQMs and 95% intervals for seven metrics.
+
+```bash
+python -m tools.compare_evaluations --output paired-paper
+```
+
+This uses the included scenario values, validates all 100 pair identities
+and compares the 35 group and library rows against the published reference.
+See [pair two completed runs](runbooks/evaluation-library.md#compare-two-completed-runs)
+to apply the same analysis to newly recorded traces.
 
 The snapshot's `control_deviation_mean` averages the absolute difference
 between the applied and supervised command fields on each trace row with two

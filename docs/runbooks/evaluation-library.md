@@ -117,12 +117,28 @@ Report generation verifies the frozen configuration, evidence and library
 manifest identities. Repeating the command accepts an identical existing
 summary and errors if the existing summary differs.
 
-## Hand off evidence to the manuscript workflow
+## Compare two completed runs
 
-Treat one scenario row as the statistical unit. Use `scenario-summary.csv`
-for per-scenario values and `group-summary.csv` for descriptive statistics
-by requested-demand group. Keep the run descriptor, library manifest and
-summary files together so the available values and input identities remain
-auditable. Keep missing values explicit. The
-[reproduction scope](../reproduction.md#scope-of-the-statistical-reports)
-covers the paper's separate paired analysis.
+Run the full Library evaluation once with each paper checkpoint. Copy the two
+run folder paths from the writable model directory and pass SB3 first.
+
+```bash
+python -m tools.compare_evaluations \
+  --runs /absolute/path/to/sb3-run /absolute/path/to/ray-run \
+  --output paired-rerun
+```
+
+The command verifies both checkpoint hashes, the library and the complete
+set of scenario IDs and seeds. It regenerates the per-run summaries and
+uses the recorded traces for episode return, post-departure stop counts
+and optimiser-intervention fractions. Missing metric values stay empty
+and the output reports the number of usable pairs for each metric.
+
+Open `paired-statistics.csv` for IQMs and 95% intervals,
+`paired-scenario-values.csv` for individual pairs, and
+`published-comparison.csv` for the differences from the published values.
+`provenance.json` records the runs, library digest and bootstrap settings.
+Use a new output directory for each comparison.
+
+To verify the paper tables directly from the archived case values, follow
+the [reproduction guide](../reproduction.md#scope-of-the-statistical-reports).

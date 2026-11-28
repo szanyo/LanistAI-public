@@ -22,6 +22,8 @@ use 10,000 paired bootstrap draws stratified by traffic group. They describe
 scenario-sampling uncertainty for the two checkpoints. The source values and
 method are in the [paired statistics](../results/extended_evaluation/paired-continuous-statistics.csv)
 and [statistical provenance](../results/extended_evaluation/statistical-provenance.json).
+To recompute these paired IQMs and intervals, use the
+[reproduction command](reproduction.md#scope-of-the-statistical-reports).
 
 ## Source files
 
