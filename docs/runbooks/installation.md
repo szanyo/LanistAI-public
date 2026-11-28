@@ -43,20 +43,8 @@ python -m pip check
 
 ## Install offline
 
-The `offline/wheels/` directory allows installation without a package index.
-
-```bash
-python tools/verify_snapshot.py --wheels
-python -m pip install --no-index --find-links offline/wheels -r requirements.txt
-python -m pip check
-```
-
-The wheel collection targets Linux x86-64 and CPython 3.13. It occupies about
-4.2 GiB and includes files larger than typical Git hosting limits. Git ignores
-the wheel directory, so distribute it separately from the source repository.
-Copy the complete `wheels` directory into `offline/wheels/`, including its
-`SHA256.json` file. Verify it before editing the repository configuration.
-The manifest records the digest of each wheel.
+The offline wheel collection targets Linux x86-64 and CPython 3.13.
+It occupies about 4.2 GiB.
 
 Download all three parts ending in `part-00`, `part-01` and `part-02` and
 the `SHA256SUMS` file. Keep their original names and place them in one
@@ -67,27 +55,38 @@ to the download directory.
 
 ```bash
 export WHEEL_ASSETS=/absolute/path/to/downloads
-(cd "$WHEEL_ASSETS" && sha256sum -c SHA256SUMS) &&
-  cat "$WHEEL_ASSETS"/lanista-wheels-linux-x86_64-cp313.tar.part-* | tar -xf -
-python tools/verify_snapshot.py --wheels
+(cd "$WHEEL_ASSETS" && sha256sum -c SHA256SUMS) && (
+  set -o pipefail
+  cat "$WHEEL_ASSETS"/lanista-wheels-linux-x86_64-cp313.tar.part-* | tar --no-same-owner -xf -
+) && python3.13 tools/verify_snapshot.py --wheels
 ```
 
-On systems where `venv` reports that `ensurepip` is missing, install the
-Python 3.13 virtual environment package provided by the operating system. If
-the offline wheel collection is present, a new environment can instead be
-created without `ensurepip` and bootstrapped from the bundled pip wheel:
+The extraction creates `offline/wheels/`. You can also copy an already
+extracted wheel directory there, including its `SHA256.json`. Run
+`python3.13 tools/verify_snapshot.py --wheels` before installing.
+
+Create the environment and install from the verified wheels. Use this block
+with a Python installation that provides `ensurepip`.
 
 ```bash
-python3.13 tools/verify_snapshot.py --wheels
-python3.13 -m venv --without-pip .venv
-PYTHONPATH="$PWD/offline/wheels/pip-25.2-py3-none-any.whl" \
-  .venv/bin/python -m pip install --no-index --find-links offline/wheels -r requirements.txt
-.venv/bin/python -m pip check
-source .venv/bin/activate
+python3.13 -m venv .venv &&
+  source .venv/bin/activate &&
+  python -m pip install --no-index --find-links offline/wheels -r requirements.txt &&
+  python -m pip check
 ```
 
-Run these commands from the repository root with no existing `.venv` directory.
-They require CPython 3.13 and the matching offline wheel collection.
+If `ensurepip` is missing, use this block to bootstrap the environment from
+the bundled pip wheel.
+
+```bash
+python3.13 -m venv --without-pip .venv &&
+  PYTHONPATH="$PWD/offline/wheels/pip-25.2-py3-none-any.whl" \
+    .venv/bin/python -m pip install --no-index --find-links offline/wheels -r requirements.txt &&
+  .venv/bin/python -m pip check &&
+  source .venv/bin/activate
+```
+
+Continue with [Configure SUMO](#configure-sumo) in the same terminal.
 
 ## Verify the snapshot
 
